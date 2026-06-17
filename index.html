@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Streaming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Overlay para mobile -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon"></div>
+                    <h2>serivia</h2>
+                </div>
+                <button class="close-sidebar-btn" id="close-sidebar-btn">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i data-lucide="home"></i> Home</a>
+                <a href="#" class="nav-item"><i data-lucide="heart"></i> Favorites</a>
+                <a href="#" class="nav-item"><i data-lucide="calendar"></i> Coming soon</a>
+                <a href="#" class="nav-item"><i data-lucide="trending-up"></i> Trending</a>
+            </nav>
+
+            <div class="nav-divider"></div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item"><i data-lucide="settings"></i> Settings</a>
+                <a href="#" class="nav-item"><i data-lucide="message-square"></i> Support</a>
+            </nav>
+
+            <div class="continue-watching">
+                <h3><i data-lucide="monitor-play"></i> Continue Watching</h3>
+                <div class="cw-list">
+                    <div class="cw-card" style="background-image: url('https://image.tmdb.org/t/p/w500/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg');">
+                        <div class="cw-info">
+                            <h4>Arcane: League of Legends</h4>
+                            <div class="cw-progress-row">
+                                <i data-lucide="play-circle"></i>
+                                <span>S1.E6</span>
+                                <div class="progress-bar-container"><div class="progress-bar" style="width: 55%"></div></div>
+                                <span>55%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cw-card" style="background-image: url('https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg');">
+                        <div class="cw-info">
+                            <h4>Blade Runner 2049</h4>
+                            <div class="cw-progress-row">
+                                <i data-lucide="play-circle"></i>
+                                <span>1h 25min</span>
+                                <div class="progress-bar-container"><div class="progress-bar" style="width: 55%"></div></div>
+                                <span>55%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-btn" id="menu-btn">
+                        <i data-lucide="menu"></i>
+                    </button>
+                    <div class="dropdown">
+                        <button class="dropdown-btn">Movies <i data-lucide="chevron-down"></i></button>
+                    </div>
+                    <div class="search-bar">
+                        <i data-lucide="search"></i>
+                        <input type="text" placeholder="Movies, series, shows...">
+                    </div>
+                </div>
+                
+                <div class="topbar-right">
+                    <button class="icon-btn"><i data-lucide="sliders-horizontal"></i></button>
+                    <button class="icon-btn" id="notify-btn"><i data-lucide="bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Yuki+R&background=random" alt="User" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Yuki R.</span>
+                            <span class="user-role">Premium</span>
+                        </div>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <section class="hero-section">
+                    <div class="hero-image" style="background-image: url('https://image.tmdb.org/t/p/original/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg');">
+                        <div class="hero-gradient"></div>
+                        <div class="hero-content">
+                            <div class="hero-tags">
+                                <span class="tag">1h 56min</span>
+                                <span class="tag">Action</span>
+                                <span class="tag">Movie</span>
+                                <span class="tag">2025</span>
+                                <span class="tag">6+</span>
+                            </div>
+                            <div class="hero-bottom">
+                                <div class="hero-title-container">
+                                    <button class="play-btn"><i data-lucide="play" fill="currentColor"></i></button>
+                                    <div class="hero-title-info">
+                                        <h2>How to Train Your Dragon</h2>
+                                        <p>Play trailer <span class="duration">2:30</span></p>
+                                    </div>
+                                </div>
+                                <button class="fav-btn"><i data-lucide="heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="categories-bar">
+                    <button class="nav-arrow left"><i data-lucide="chevron-left"></i></button>
+                    <div class="categories-list" id="categories-list">
+                        <button class="category-pill">Trending</button>
+                        <button class="category-pill">Adventure</button>
+                        <button class="category-pill active">Action</button>
+                        <button class="category-pill">Comedy</button>
+                        <button class="category-pill">Crime</button>
+                        <button class="category-pill">Drama</button>
+                        <button class="category-pill">Fantasy</button>
+                        <button class="category-pill">Horror</button>
+                        <button class="category-pill">Sci-Fi</button>
+                    </div>
+                    <button class="nav-arrow right"><i data-lucide="chevron-right"></i></button>
+                </section>
+
+                <section class="movie-grid" id="movie-grid">
+                    <!-- Filmes injetados via JS -->
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
